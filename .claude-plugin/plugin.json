@@ -1,0 +1,11 @@
+{
+  "name": "christmas-theme",
+  "version": "1.0.0",
+  "description": "A festive theme for the Claude Code desktop app: falling snow, a Santa who grows as your context fills, a naughty list, an advent calendar and sleigh-bell sounds.",
+  "author": { "name": "Werino", "url": "https://github.com/Werino" },
+  "homepage": "https://github.com/Werino/claude-christmas-theme",
+  "repository": "https://github.com/Werino/claude-christmas-theme",
+  "license": "MIT",
+  "keywords": ["theme", "christmas", "holiday", "snow", "fun"],
+  "types": "./types/index.d.ts"
+}

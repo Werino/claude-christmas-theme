@@ -1,0 +1,15 @@
+{
+  "name": "claude-christmas-theme",
+  "description": "A festive Christmas theme mod for Claude Code.",
+  "owner": {
+    "name": "Werino",
+    "url": "https://github.com/Werino"
+  },
+  "plugins": [
+    {
+      "name": "christmas-theme",
+      "source": "./",
+      "description": "A festive theme for the Claude Code desktop app: falling snow, a Santa who grows as your context fills, a naughty list, an advent calendar and sleigh-bell sounds."
+    }
+  ]
+}
